@@ -1,0 +1,199 @@
+{
+ "images": [
+  {
+   "key": "hero-home",
+   "label": "Himalayan valley at sunrise",
+   "alt": "Sunrise light over a Himalayan valley with a winding road",
+   "tone": "#12363F",
+   "file": "hero-home.webp"
+  },
+  {
+   "key": "goa",
+   "label": "Goa beach",
+   "alt": "Palm-lined Goa beach at dusk",
+   "tone": "#1B4A52",
+   "file": "goa.webp"
+  },
+  {
+   "key": "kashmir",
+   "label": "Kashmir Dal Lake",
+   "alt": "Shikara boats on Dal Lake, Kashmir",
+   "tone": "#24505C",
+   "file": "kashmir.webp"
+  },
+  {
+   "key": "manali",
+   "label": "Manali snow valley",
+   "alt": "Snow-covered Solang Valley near Manali",
+   "tone": "#2E5A6B",
+   "file": "manali.webp"
+  },
+  {
+   "key": "kerala",
+   "label": "Kerala backwaters",
+   "alt": "Houseboat on the Kerala backwaters",
+   "tone": "#1D4D3F",
+   "file": "kerala.webp"
+  },
+  {
+   "key": "rajasthan",
+   "label": "Rajasthan fort",
+   "alt": "Amber Fort at golden hour, Rajasthan",
+   "tone": "#6B4A24",
+   "file": "rajasthan.webp"
+  },
+  {
+   "key": "mahabaleshwar",
+   "label": "Mahabaleshwar viewpoint",
+   "alt": "Green valley viewpoint at Mahabaleshwar in monsoon",
+   "tone": "#1F4A34",
+   "file": "mahabaleshwar.webp"
+  },
+  {
+   "key": "chardham",
+   "label": "Char Dham Yatra",
+   "alt": "Pilgrims on the Char Dham route in Uttarakhand",
+   "tone": "#3A3F57",
+   "file": "chardham.webp"
+  },
+  {
+   "key": "kedarnath",
+   "label": "Kedarnath Temple",
+   "alt": "Kedarnath Temple with snow peaks behind",
+   "tone": "#33405A",
+   "file": "kedarnath.webp"
+  },
+  {
+   "key": "badrinath",
+   "label": "Badrinath Temple",
+   "alt": "Badrinath Temple beside the Alaknanda river",
+   "tone": "#4A3F52",
+   "file": "badrinath.webp"
+  },
+  {
+   "key": "gangotri",
+   "label": "Gangotri",
+   "alt": "Gangotri Temple and the Bhagirathi river",
+   "tone": "#2F4A5A",
+   "file": "gangotri.webp"
+  },
+  {
+   "key": "yamunotri",
+   "label": "Yamunotri",
+   "alt": "Yamunotri Temple in the Garhwal Himalaya",
+   "tone": "#3B4A4F",
+   "file": "yamunotri.webp"
+  },
+  {
+   "key": "rishikesh",
+   "label": "Rishikesh Ganga Aarti",
+   "alt": "Evening Ganga Aarti at Rishikesh",
+   "tone": "#5A4426",
+   "file": "rishikesh.webp"
+  },
+  {
+   "key": "dubai",
+   "label": "Dubai skyline",
+   "alt": "Dubai skyline at dusk",
+   "tone": "#2A3550",
+   "file": "dubai.webp"
+  },
+  {
+   "key": "thailand",
+   "label": "Thailand islands",
+   "alt": "Longtail boats off a Thai island beach",
+   "tone": "#1B5058",
+   "file": "thailand.webp"
+  },
+  {
+   "key": "singapore",
+   "label": "Singapore Marina Bay",
+   "alt": "Marina Bay waterfront in Singapore",
+   "tone": "#2B3F5C",
+   "file": "singapore.webp"
+  },
+  {
+   "key": "bali",
+   "label": "Bali rice terraces",
+   "alt": "Tegallalang rice terraces in Bali",
+   "tone": "#2A5B3C",
+   "file": "bali.webp"
+  },
+  {
+   "key": "switzerland",
+   "label": "Swiss Alps",
+   "alt": "Swiss alpine village below snow peaks",
+   "tone": "#2D5470",
+   "file": "switzerland.webp"
+  },
+  {
+   "key": "maldives",
+   "label": "Maldives lagoon",
+   "alt": "Overwater villas on a Maldives lagoon",
+   "tone": "#17606B",
+   "file": "maldives.webp"
+  },
+  {
+   "key": "nepal",
+   "label": "Nepal Himalaya",
+   "alt": "Annapurna range seen from Nepal",
+   "tone": "#34506A",
+   "file": "nepal.webp"
+  },
+  {
+   "key": "kathmandu",
+   "label": "Kathmandu Durbar Square",
+   "alt": "Temples at Kathmandu Durbar Square",
+   "tone": "#5A3E2C",
+   "file": "kathmandu.webp"
+  },
+  {
+   "key": "pokhara",
+   "label": "Pokhara Phewa Lake",
+   "alt": "Phewa Lake with Himalayan reflection, Pokhara",
+   "tone": "#1F5560",
+   "file": "pokhara.webp"
+  },
+  {
+   "key": "pashupatinath",
+   "label": "Pashupatinath Temple",
+   "alt": "Pashupatinath Temple complex on the Bagmati river",
+   "tone": "#5C4A2A",
+   "file": "pashupatinath.webp"
+  },
+  {
+   "key": "muktinath",
+   "label": "Muktinath",
+   "alt": "Muktinath Temple in the Mustang region",
+   "tone": "#4A4A3A",
+   "file": "muktinath.webp"
+  },
+  {
+   "key": "lumbini",
+   "label": "Lumbini",
+   "alt": "Maya Devi Temple area in Lumbini",
+   "tone": "#3F5A3A",
+   "file": "lumbini.webp"
+  }
+ ],
+ "videos": [
+  {
+   "key": "hero-home",
+   "file": "hero-home.mp4",
+   "poster": "hero-home",
+   "label": "Home hero loop"
+  },
+  {
+   "key": "chardham",
+   "file": "chardham.mp4",
+   "poster": "chardham",
+   "label": "Char Dham loop"
+  },
+  {
+   "key": "nepal",
+   "file": "nepal.mp4",
+   "poster": "nepal",
+   "label": "Nepal loop"
+  }
+ ]
+}
